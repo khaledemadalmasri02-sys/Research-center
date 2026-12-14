@@ -25,12 +25,12 @@
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
-    "hono": "^4.0.0",
-    "postal-mime": "^2.7.6"
+    "hono": "^5.0.1",
+    "postal-mime": "^4.2.1"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "5.20260815.1",
-    "vitest": "^2.1.9",
+    "vitest": "^5.1.2",
     "wrangler": "^4.123.0"
   }
 }
